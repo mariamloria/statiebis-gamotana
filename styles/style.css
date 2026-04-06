@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header.flex{
+    justify-content: center;
+}
+header{
+    padding: 30px;
+    box-shadow: 0 3px 5px blue;
+}
+header ul{
+    width: 700px;
+}
+header ul a{
+    padding: 5px 10px;
+    color: rgb(57, 143, 218);
+}
+.articlecont{
+    width: 1400px;
+    margin: 50px auto;
+}
+.articlecont.flex{
+    flex-wrap: wrap;
+}
+article{
+    width: 400px;
+    padding: 10px;
+    border: 1px solid black;
+}
+.articlecont .infoimg{
+    height: 200px;
+    overflow: hidden;
+}
+.articlecont img{
+    width: 100%;
+}
+.articlecont h2{
+    margin: 10px 0;
+}
